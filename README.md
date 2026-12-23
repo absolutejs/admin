@@ -44,3 +44,10 @@ Authorization must be enforced on the server. Navigation filtering is a presenta
 ## License
 
 Business Source License 1.1. See [LICENSE](./LICENSE).
+
+## Health
+
+`@absolutejs/admin` has no health checks of its own, and needs none: roles,
+capabilities, navigation and security read models are computed in memory, with
+no I/O. The stores and services behind an admin console report through their own
+packages' `/health` exports.
